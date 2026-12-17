@@ -6,9 +6,9 @@
 
 **Enterprise Infrastructure | Systems Engineering | Digital Solutions**
 
-![Location](https://img.shields.io/badge/Riyadh-Saudi%20Arabia-087F8C?style=for-the-badge&logo=googlemaps&logoColor=white)
-[![GitHub](https://img.shields.io/badge/GitHub-iaamirbhat-181717?style=for-the-badge&logo=github)](https://github.com/iaamirbhat)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://iaamirbhat.github.io/)
+![Location](https://img.shields.io/badge/Riyadh-Saudi%20Arabia-087F8C?style=flat-square&logo=googlemaps&logoColor=white)
+[<img src="https://cdn.simpleicons.org/github" alt="GitHub" width="30" height="30"> GitHub &nbsp; ](https://github.com/iaamirbhat)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://iaamirbhat.github.io/)
 
 *From Kashmir, India · Based in Riyadh, Saudi Arabia*
 
@@ -22,9 +22,10 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 
 ## 💼 Professional experience
 
-### Daym Omrania Contracting Company — Riyadh, Saudi Arabia
+### Daym Omrania DOC — Riyadh, Saudi Arabia
 
-[![DAYM Omrania](https://img.shields.io/badge/DAYM%20OMRANIA-Contracting%20Company-164E63?style=for-the-badge)](https://daym.sa/)
+<a href="https://daym.sa/"><img src="assets/daym.png" alt="Daym Omrania DOC" width="84"></a>
+
 **IT & Cybersecurity Engineer** | 28 July 2026 – Present
 
 ![Current role](https://img.shields.io/badge/Status-Currently%20Working-16803C?style=flat-square)
@@ -37,7 +38,8 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 
 ### Lenovo — India
 
-[![Lenovo](https://img.shields.io/badge/Lenovo-E2231A?style=for-the-badge&logo=lenovo&logoColor=white)](https://www.lenovo.com/)
+<a href="https://www.lenovo.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_logo_2015.svg" alt="Lenovo" width="140"></a>
+
 **Technical System Engineer** | 13 January 2025 – 29 June 2026
 
 ![Previous role](https://img.shields.io/badge/Status-Previous%20Experience-64748B?style=flat-square)
@@ -50,51 +52,51 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 
 ### Enterprise systems & hardware
 
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=for-the-badge)
-![Dell PowerEdge](https://img.shields.io/badge/Dell%20PowerEdge-0076CE?style=for-the-badge&logo=dell&logoColor=white)
-![Lenovo](https://img.shields.io/badge/Lenovo-E2231A?style=for-the-badge&logo=lenovo&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white)
+<img src="https://cdn.simpleicons.org/windows8" alt="Windows Server" width="30" height="30"> Windows Server &nbsp; 
+![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=flat-square)
+<img src="https://cdn.simpleicons.org/dell" alt="Dell PowerEdge" width="30" height="30"> Dell PowerEdge &nbsp; 
+<img src="https://cdn.simpleicons.org/lenovo" alt="Lenovo" width="30" height="30"> Lenovo &nbsp; 
+<img src="https://cdn.simpleicons.org/linux" alt="Linux" width="30" height="30"> Linux &nbsp; 
 
 ### Storage, backup & data migration
 
-![QNAP NAS](https://img.shields.io/badge/QNAP%20NAS-0055A5?style=for-the-badge&logo=qnap&logoColor=white)
-![Qsync Central](https://img.shields.io/badge/Qsync%20Central-0055A5?style=for-the-badge)
-![Hybrid Backup Sync 3](https://img.shields.io/badge/Hybrid%20Backup%20Sync%203-0055A5?style=for-the-badge)
-![Dropbox](https://img.shields.io/badge/Dropbox-0061FF?style=for-the-badge&logo=dropbox&logoColor=white)
-![FreeFileSync](https://img.shields.io/badge/FreeFileSync-388E3C?style=for-the-badge)
-![Data Migration](https://img.shields.io/badge/Data%20Migration-0F766E?style=for-the-badge)
-![SMB File Sharing](https://img.shields.io/badge/SMB%20File%20Sharing-475569?style=for-the-badge)
-![Backup & Recovery](https://img.shields.io/badge/Backup%20%26%20Recovery-2563EB?style=for-the-badge)
+<img src="https://cdn.simpleicons.org/qnap" alt="QNAP NAS" width="30" height="30"> QNAP NAS &nbsp; 
+![Qsync Central](https://img.shields.io/badge/Qsync%20Central-0055A5?style=flat-square)
+![Hybrid Backup Sync 3](https://img.shields.io/badge/Hybrid%20Backup%20Sync%203-0055A5?style=flat-square)
+<img src="https://cdn.simpleicons.org/dropbox" alt="Dropbox" width="30" height="30"> Dropbox &nbsp; 
+![FreeFileSync](https://img.shields.io/badge/FreeFileSync-388E3C?style=flat-square)
+![Data Migration](https://img.shields.io/badge/Data%20Migration-0F766E?style=flat-square)
+![SMB File Sharing](https://img.shields.io/badge/SMB%20File%20Sharing-475569?style=flat-square)
+![Backup & Recovery](https://img.shields.io/badge/Backup%20%26%20Recovery-2563EB?style=flat-square)
 
 ### Networking, security & communications
 
-![Aruba Instant On](https://img.shields.io/badge/Aruba%20Instant%20On-F58220?style=for-the-badge)
-![HPE Aruba](https://img.shields.io/badge/HPE%20Aruba-01A982?style=for-the-badge)
-![Grandstream UCM](https://img.shields.io/badge/Grandstream%20UCM-164E63?style=for-the-badge)
-![Hikvision](https://img.shields.io/badge/Hikvision-D71920?style=for-the-badge)
-![DNS & DHCP](https://img.shields.io/badge/DNS%20%26%20DHCP-334155?style=for-the-badge)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-334155?style=for-the-badge)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-7C3AED?style=for-the-badge)
-![Microsoft Outlook](https://img.shields.io/badge/Microsoft%20Outlook-0078D4?style=for-the-badge)
-![MailHostBox](https://img.shields.io/badge/MailHostBox-475569?style=for-the-badge)
+![Aruba Instant On](https://img.shields.io/badge/Aruba%20Instant%20On-F58220?style=flat-square)
+![HPE Aruba](https://img.shields.io/badge/HPE%20Aruba-01A982?style=flat-square)
+![Grandstream UCM](https://img.shields.io/badge/Grandstream%20UCM-164E63?style=flat-square)
+![Hikvision](https://img.shields.io/badge/Hikvision-D71920?style=flat-square)
+![DNS & DHCP](https://img.shields.io/badge/DNS%20%26%20DHCP-334155?style=flat-square)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-334155?style=flat-square)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-7C3AED?style=flat-square)
+![Microsoft Outlook](https://img.shields.io/badge/Microsoft%20Outlook-0078D4?style=flat-square)
+![MailHostBox](https://img.shields.io/badge/MailHostBox-475569?style=flat-square)
 
 ### Software & web development
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-A87900?style=for-the-badge&logo=javascript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
-![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
+<img src="https://cdn.simpleicons.org/python" alt="Python" width="30" height="30"> Python &nbsp; 
+<img src="https://cdn.simpleicons.org/javascript" alt="JavaScript" width="30" height="30"> JavaScript &nbsp; 
+<img src="https://cdn.simpleicons.org/php" alt="PHP" width="30" height="30"> PHP &nbsp; 
+<img src="https://cdn.simpleicons.org/react" alt="React" width="30" height="30"> React &nbsp; 
+<img src="https://cdn.simpleicons.org/nextdotjs" alt="Next.js" width="30" height="30"> Next.js &nbsp; 
+<img src="https://cdn.simpleicons.org/nodedotjs" alt="Node.js" width="30" height="30"> Node.js &nbsp; 
+<img src="https://cdn.simpleicons.org/mysql" alt="MySQL" width="30" height="30"> MySQL &nbsp; 
+<img src="https://cdn.simpleicons.org/sqlite" alt="SQLite" width="30" height="30"> SQLite &nbsp; 
+<img src="https://cdn.simpleicons.org/prisma" alt="Prisma" width="30" height="30"> Prisma &nbsp; 
+<img src="https://cdn.simpleicons.org/wordpress" alt="WordPress" width="30" height="30"> WordPress &nbsp; 
+<img src="https://cdn.simpleicons.org/git" alt="Git" width="30" height="30"> Git &nbsp; 
+<img src="https://cdn.simpleicons.org/github" alt="GitHub" width="30" height="30"> GitHub &nbsp; 
+<img src="https://cdn.simpleicons.org/hostinger" alt="Hostinger" width="30" height="30"> Hostinger &nbsp; 
+<img src="https://cdn.simpleicons.org/cpanel" alt="cPanel" width="30" height="30"> cPanel &nbsp; 
 
 | Domain | Technologies |
 |---|---|
@@ -139,16 +141,6 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 ## 🎓 Education
 
 **Bachelor of Computer Applications (BCA)** — Islamia College of Science & Commerce, Srinagar, 2024
-
-## 📊 GitHub activity
-
-<div align="center">
-
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=iaamirbhat&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iaamirbhat&layout=compact&theme=github_dark&hide_border=true)
-
-</div>
 
 ---
 
