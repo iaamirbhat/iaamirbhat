@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="assets/profile-header.svg" alt="Aamir Hassan — IT & Cybersecurity Engineer · Full-Stack Developer" width="100%">
+# AAMIR HASSAN
 
-**Enterprise Infrastructure · Systems Engineering · Digital Solutions**
+### IT & Cybersecurity Engineer · Full-Stack Developer
 
-[GitHub](https://github.com/iaamirbhat) · [Professional Portfolio](https://iaamirbhat.github.io/)
+**Enterprise Infrastructure | Systems Engineering | Digital Solutions**
 
-Riyadh, Saudi Arabia · Kashmir, India
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iaamirbhat) [![Portfolio](https://img.shields.io/badge/PROFESSIONAL%20PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://iaamirbhat.github.io/) ![Riyadh](https://img.shields.io/badge/RIYADH%2C%20SAUDI%20ARABIA-087F8C?style=for-the-badge&logo=googlemaps&logoColor=white)
+
+*From Kashmir, India · Based in Riyadh, Saudi Arabia*
 
 </div>
 
