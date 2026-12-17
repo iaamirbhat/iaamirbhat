@@ -18,13 +18,7 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 
 ## 💼 Professional experience
 
-<img src="assets/daym.png" alt="Daym Omrania DOC" width="115" align="left">
-
-**Daym Omrania DOC**  
-IT & Cybersecurity Engineer  
-28 July 2026 – Present · Riyadh, Saudi Arabia
-
-<br clear="all">
+<table><tr><td width="100" align="center" valign="middle"><img src="assets/daym.png" alt="DAYM" width="54" height="64"></td><td valign="middle"><strong>Daym Omrania DOC</strong><br>IT &amp; Cybersecurity Engineer<br>28 July 2026 – Present · Riyadh, Saudi Arabia</td></tr></table>
 
 - Windows Server, Active Directory, enterprise storage and network services.
 - LAN, managed switches, VoIP, endpoint support and business applications.
@@ -32,13 +26,7 @@ IT & Cybersecurity Engineer
 
 ---
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_logo_2015.svg" width="115" alt="Lenovo" align="left">
-
-**Lenovo**  
-Technical System Engineer  
-13 January 2025 – 29 June 2026 · India
-
-<br clear="all">
+<table><tr><td width="100" align="center" valign="middle"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_logo_2015.svg" alt="Lenovo" width="80"></td><td valign="middle"><strong>Lenovo</strong><br>Technical System Engineer<br>13 January 2025 – 29 June 2026 · India</td></tr></table>
 
 - Hardware and software diagnostics, operating systems, drivers and firmware.
 - Technical support, service requests and documentation.
