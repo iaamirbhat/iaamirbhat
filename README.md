@@ -20,7 +20,7 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 
 ## 💼 Professional experience
 
-<table><tr><td width="100" align="center" valign="middle"><img src="assets/daym.png" alt="DAYM" width="54" height="64"></td><td valign="middle"><strong>Daym Omrania DOC</strong><br>IT &amp; Cybersecurity Engineer<br>28 July 2026 – Present · Riyadh, Saudi Arabia</td></tr></table>
+<table><tr><td width="76" align="center" valign="middle"><img src="assets/daym.png" alt="DAYM" width="54" height="64"></td><td valign="middle"><strong>Daym Omrania DOC</strong><br>IT &amp; Cybersecurity Engineer<br>28 July 2026 – Present<br>Riyadh, Saudi Arabia</td></tr></table>
 
 - Windows Server, Active Directory, enterprise storage and network services.
 - LAN, managed switches, VoIP, endpoint support and business applications.
@@ -28,7 +28,7 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 
 ---
 
-<table><tr><td width="100" align="center" valign="middle"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_logo_2015.svg" alt="Lenovo" width="80"></td><td valign="middle"><strong>Lenovo</strong><br>Technical System Engineer<br>13 January 2025 – 29 June 2026<br>Head Office: Bengaluru (Bangalore), Karnataka, India</td></tr></table>
+<table><tr><td width="76" align="center" valign="middle"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_logo_2015.svg" alt="Lenovo" width="80"></td><td valign="middle"><strong>Lenovo</strong><br>Technical System Engineer<br>13 January 2025 – 29 June 2026<br>Head Office: Bengaluru (Bangalore),<br>Karnataka, India</td></tr></table>
 
 - Hardware and software diagnostics, operating systems, drivers and firmware.
 - Technical support, service requests and documentation.
@@ -55,32 +55,60 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-A87900?style=for-the-badge&logo=javascript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![React](https://img.shields.io/badge/REACT-087EA4?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![MySQL](https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![WordPress](https://img.shields.io/badge/WORDPRESS-21759B?style=for-the-badge&logo=wordpress&logoColor=white) ![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
 
-| Domain | Technologies |
-|---|---|
-| Systems | Windows Server, Active Directory, Group Policy, Windows, Linux |
-| Networking | TCP/IP, DNS, DHCP, LAN/WAN, VPN, Aruba, VoIP |
-| Security | Kali Linux, network security, access control, endpoint security |
-| Development | HTML, CSS, JavaScript, PHP, Python, Node.js, React, Next.js |
-| Databases | MySQL, SQLite, Prisma |
-| Infrastructure | QNAP NAS, Dell PowerEdge, backup and recovery, virtualization, Hyper-V, VMware |
-| Data migration | QNAP HBS 3, Qsync Central, Dropbox-to-NAS migration, FreeFileSync, server-to-server transfers, SMB shares |
-| Communications | Grandstream UCM6301, IP telephony, Microsoft Outlook, IMAP/SMTP, SPF, DKIM, MX records |
-| Physical IT | Hikvision attendance and access-control devices, network printers, workstation diagnostics |
-| Web & cloud | WordPress, cPanel, Hostinger, Git, GitHub, cloud fundamentals |
+<details>
+<summary><strong>Detailed technical expertise</strong></summary>
+
+- **Systems:** Windows Server, Active Directory, Group Policy, Windows, Linux
+- **Networking:** TCP/IP, DNS, DHCP, LAN/WAN, VPN, Aruba, VoIP
+- **Security:** Kali Linux, network security, access control, endpoint security
+- **Development:** HTML, CSS, JavaScript, PHP, Python, Node.js, React, Next.js
+- **Databases:** MySQL, SQLite, Prisma
+- **Infrastructure:** QNAP NAS, Dell PowerEdge, backup and recovery, virtualization, Hyper-V, VMware
+- **Data migration:** QNAP HBS 3, Qsync Central, Dropbox-to-NAS migration, FreeFileSync, server-to-server transfers, SMB shares
+- **Communications:** Grandstream UCM6301, IP telephony, Microsoft Outlook, IMAP/SMTP, SPF, DKIM, MX records
+- **Physical IT:** Hikvision attendance and access-control devices, network printers, workstation diagnostics
+- **Web & cloud:** WordPress, cPanel, Hostinger, Git, GitHub, cloud fundamentals
+
+</details>
 
 ## 🚀 Featured software projects
 
-| Project | Description | Stage |
-|---|---|---|
-| DAYM Omrania Website | Bilingual construction portfolio, project management CMS and optimized media | Development / maintenance |
-| Rosewood | Bilingual corporate website with project galleries and administration | Prototype |
-| CloudIVO | Digital commerce, hosting management, customer support and employee attendance | In development |
-| DAYM Mail AI | Outlook-inspired email workspace with planned AI assistance | Paused prototype |
-| Nflix | Streaming platform and live broadcast studio prototype | In development |
-| ZuvKart | Hyperlocal e-commerce and delivery marketplace for Kashmir | Interactive prototype |
-| NusukKeyManager | Swift-based referral-link management project | Project |
-| School LMS | Proposed K–10 learning management and school administration platform | Planned |
-| Personal Portfolio | Professional portfolio and resume website | [View portfolio](https://iaamirbhat.github.io/) |
+**DAYM Omrania Website**  
+Bilingual construction portfolio, project management CMS and optimized media  
+*Development / maintenance*
+
+**Rosewood**  
+Bilingual corporate website with project galleries and administration  
+*Prototype*
+
+**CloudIVO**  
+Digital commerce, hosting management, customer support and employee attendance  
+*In development*
+
+**DAYM Mail AI**  
+Outlook-inspired email workspace with planned AI assistance  
+*Paused prototype*
+
+**Nflix**  
+Streaming platform and live broadcast studio prototype  
+*In development*
+
+**ZuvKart**  
+Hyperlocal e-commerce and delivery marketplace for Kashmir  
+*Interactive prototype*
+
+**NusukKeyManager**  
+Swift-based referral-link management project  
+*Project*
+
+**School LMS**  
+Proposed K–10 learning management and school administration platform  
+*Planned*
+
+**Personal Portfolio**  
+Professional portfolio and resume website  
+*[View portfolio](https://iaamirbhat.github.io/)*
+
 
 ## 🌐 Enterprise infrastructure projects
 
