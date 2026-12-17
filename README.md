@@ -1,16 +1,12 @@
 <div align="center">
 
-# AAMIR HASSAN
+<img src="assets/profile-header.svg" alt="Aamir Hassan — IT & Cybersecurity Engineer · Full-Stack Developer" width="100%">
 
-### IT & Cybersecurity Engineer · Full-Stack Developer
+**Enterprise Infrastructure · Systems Engineering · Digital Solutions**
 
-**Enterprise Infrastructure | Systems Engineering | Digital Solutions**
+[GitHub](https://github.com/iaamirbhat) · [Professional Portfolio](https://iaamirbhat.github.io/)
 
-![Location](https://img.shields.io/badge/Riyadh-Saudi%20Arabia-087F8C?style=flat-square&logo=googlemaps&logoColor=white)
-[<img src="https://cdn.simpleicons.org/github" alt="GitHub" width="30" height="30"> GitHub &nbsp; ](https://github.com/iaamirbhat)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://iaamirbhat.github.io/)
-
-*From Kashmir, India · Based in Riyadh, Saudi Arabia*
+Riyadh, Saudi Arabia · Kashmir, India
 
 </div>
 
@@ -22,81 +18,56 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 
 ## 💼 Professional experience
 
-### Daym Omrania DOC — Riyadh, Saudi Arabia
+<table>
+<tr><td align="center" width="145"><a href="https://daym.sa/"><img src="assets/daym.png" width="84" alt="DAYM"></a></td><td><strong>Daym Omrania DOC</strong><br>IT &amp; Cybersecurity Engineer<br>Riyadh, Saudi Arabia · 28 July 2026 – Present<br><strong>Current position</strong></td></tr>
+<tr><td colspan="2">
 
-<a href="https://daym.sa/"><img src="assets/daym.png" alt="Daym Omrania DOC" width="84"></a>
+- Windows Server, Active Directory, enterprise storage and network services.
+- LAN, managed switches, VoIP, endpoint support and business applications.
+- Corporate websites, internal tools, backup, data migration and infrastructure security.
 
-**IT & Cybersecurity Engineer** | 28 July 2026 – Present
+</td></tr>
+<tr><td align="center"><a href="https://www.lenovo.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_logo_2015.svg" width="115" alt="Lenovo"></a></td><td><strong>Lenovo</strong><br>Technical System Engineer<br>India · 13 January 2025 – 29 June 2026</td></tr>
+<tr><td colspan="2">
 
-![Current role](https://img.shields.io/badge/Status-Currently%20Working-16803C?style=flat-square)
+- Hardware and software diagnostics, operating systems, drivers and firmware.
+- Technical support, service requests and documentation.
 
-- Administer Windows Server, Active Directory, network services and enterprise storage.
-- Support LAN infrastructure, managed switches, VoIP, endpoints and business applications.
-- Troubleshoot connectivity, email delivery, DNS and access-control issues.
-- Develop and maintain corporate websites, internal tools and digital workflows.
-- Support backup, disaster recovery, data migration and infrastructure security.
-
-### Lenovo — India
-
-<a href="https://www.lenovo.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_logo_2015.svg" alt="Lenovo" width="140"></a>
-
-**Technical System Engineer** | 13 January 2025 – 29 June 2026
-
-![Previous role](https://img.shields.io/badge/Status-Previous%20Experience-64748B?style=flat-square)
-
-- Hardware and software troubleshooting, system diagnostics and technical support.
-- Operating system, driver, BIOS and firmware troubleshooting.
-- Service request handling and technical documentation.
+</td></tr>
+</table>
 
 ## 🛠️ Technical skills
 
 ### Enterprise systems & hardware
 
-<img src="https://cdn.simpleicons.org/windows8" alt="Windows Server" width="30" height="30"> Windows Server &nbsp; 
-![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=flat-square)
-<img src="https://cdn.simpleicons.org/dell" alt="Dell PowerEdge" width="30" height="30"> Dell PowerEdge &nbsp; 
-<img src="https://cdn.simpleicons.org/lenovo" alt="Lenovo" width="30" height="30"> Lenovo &nbsp; 
-<img src="https://cdn.simpleicons.org/linux" alt="Linux" width="30" height="30"> Linux &nbsp; 
+<table>
+<tr><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows8/windows8-original.svg" width="42" height="42" alt=""><br><strong>Windows Server</strong></td><td align="center" width="150"><strong>Active Directory</strong></td><td align="center" width="150"><img src="https://cdn.simpleicons.org/dell" width="42" height="42" alt=""><br><strong>Dell PowerEdge</strong></td><td align="center" width="150"><strong>Lenovo</strong></td></tr>
+<tr><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="42" height="42" alt=""><br><strong>Linux</strong></td></tr>
+</table>
 
 ### Storage, backup & data migration
 
-<img src="https://cdn.simpleicons.org/qnap" alt="QNAP NAS" width="30" height="30"> QNAP NAS &nbsp; 
-![Qsync Central](https://img.shields.io/badge/Qsync%20Central-0055A5?style=flat-square)
-![Hybrid Backup Sync 3](https://img.shields.io/badge/Hybrid%20Backup%20Sync%203-0055A5?style=flat-square)
-<img src="https://cdn.simpleicons.org/dropbox" alt="Dropbox" width="30" height="30"> Dropbox &nbsp; 
-![FreeFileSync](https://img.shields.io/badge/FreeFileSync-388E3C?style=flat-square)
-![Data Migration](https://img.shields.io/badge/Data%20Migration-0F766E?style=flat-square)
-![SMB File Sharing](https://img.shields.io/badge/SMB%20File%20Sharing-475569?style=flat-square)
-![Backup & Recovery](https://img.shields.io/badge/Backup%20%26%20Recovery-2563EB?style=flat-square)
+<table>
+<tr><td align="center" width="150"><img src="https://cdn.simpleicons.org/qnap" width="42" height="42" alt=""><br><strong>QNAP NAS</strong></td><td align="center" width="150"><img src="https://cdn.simpleicons.org/dropbox" width="42" height="42" alt=""><br><strong>Dropbox</strong></td><td align="center" width="150"><strong>Qsync Central</strong></td><td align="center" width="150"><strong>Hybrid Backup Sync 3</strong></td></tr>
+<tr><td align="center" width="150"><strong>FreeFileSync</strong></td><td align="center" width="150"><strong>Data Migration</strong></td><td align="center" width="150"><strong>SMB</strong></td><td align="center" width="150"><strong>Backup &amp; Recovery</strong></td></tr>
+</table>
 
 ### Networking, security & communications
 
-![Aruba Instant On](https://img.shields.io/badge/Aruba%20Instant%20On-F58220?style=flat-square)
-![HPE Aruba](https://img.shields.io/badge/HPE%20Aruba-01A982?style=flat-square)
-![Grandstream UCM](https://img.shields.io/badge/Grandstream%20UCM-164E63?style=flat-square)
-![Hikvision](https://img.shields.io/badge/Hikvision-D71920?style=flat-square)
-![DNS & DHCP](https://img.shields.io/badge/DNS%20%26%20DHCP-334155?style=flat-square)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-334155?style=flat-square)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-7C3AED?style=flat-square)
-![Microsoft Outlook](https://img.shields.io/badge/Microsoft%20Outlook-0078D4?style=flat-square)
-![MailHostBox](https://img.shields.io/badge/MailHostBox-475569?style=flat-square)
+<table>
+<tr><td align="center" width="150"><strong>Aruba Instant On</strong></td><td align="center" width="150"><strong>HPE Aruba</strong></td><td align="center" width="150"><strong>Grandstream UCM</strong></td><td align="center" width="150"><strong>Hikvision</strong></td></tr>
+<tr><td align="center" width="150"><strong>DNS &amp; DHCP</strong></td><td align="center" width="150"><strong>TCP/IP</strong></td><td align="center" width="150"><strong>Cybersecurity</strong></td><td align="center" width="150"><strong>Outlook</strong></td></tr>
+<tr><td align="center" width="150"><strong>MailHostBox</strong></td></tr>
+</table>
 
 ### Software & web development
 
-<img src="https://cdn.simpleicons.org/python" alt="Python" width="30" height="30"> Python &nbsp; 
-<img src="https://cdn.simpleicons.org/javascript" alt="JavaScript" width="30" height="30"> JavaScript &nbsp; 
-<img src="https://cdn.simpleicons.org/php" alt="PHP" width="30" height="30"> PHP &nbsp; 
-<img src="https://cdn.simpleicons.org/react" alt="React" width="30" height="30"> React &nbsp; 
-<img src="https://cdn.simpleicons.org/nextdotjs" alt="Next.js" width="30" height="30"> Next.js &nbsp; 
-<img src="https://cdn.simpleicons.org/nodedotjs" alt="Node.js" width="30" height="30"> Node.js &nbsp; 
-<img src="https://cdn.simpleicons.org/mysql" alt="MySQL" width="30" height="30"> MySQL &nbsp; 
-<img src="https://cdn.simpleicons.org/sqlite" alt="SQLite" width="30" height="30"> SQLite &nbsp; 
-<img src="https://cdn.simpleicons.org/prisma" alt="Prisma" width="30" height="30"> Prisma &nbsp; 
-<img src="https://cdn.simpleicons.org/wordpress" alt="WordPress" width="30" height="30"> WordPress &nbsp; 
-<img src="https://cdn.simpleicons.org/git" alt="Git" width="30" height="30"> Git &nbsp; 
-<img src="https://cdn.simpleicons.org/github" alt="GitHub" width="30" height="30"> GitHub &nbsp; 
-<img src="https://cdn.simpleicons.org/hostinger" alt="Hostinger" width="30" height="30"> Hostinger &nbsp; 
-<img src="https://cdn.simpleicons.org/cpanel" alt="cPanel" width="30" height="30"> cPanel &nbsp; 
+<table>
+<tr><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="42" height="42" alt=""><br><strong>Python</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="42" height="42" alt=""><br><strong>JavaScript</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="42" height="42" alt=""><br><strong>PHP</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="42" height="42" alt=""><br><strong>React</strong></td></tr>
+<tr><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="42" height="42" alt=""><br><strong>Next.js</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="42" height="42" alt=""><br><strong>Node.js</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="42" height="42" alt=""><br><strong>MySQL</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="42" height="42" alt=""><br><strong>SQLite</strong></td></tr>
+<tr><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg" width="42" height="42" alt=""><br><strong>Prisma</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-original.svg" width="42" height="42" alt=""><br><strong>WordPress</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt=""><br><strong>Git</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="42" height="42" alt=""><br><strong>GitHub</strong></td></tr>
+<tr><td align="center" width="150"><img src="https://cdn.simpleicons.org/hostinger" width="42" height="42" alt=""><br><strong>Hostinger</strong></td><td align="center" width="150"><img src="https://cdn.simpleicons.org/cpanel" width="42" height="42" alt=""><br><strong>cPanel</strong></td></tr>
+</table>
 
 | Domain | Technologies |
 |---|---|
