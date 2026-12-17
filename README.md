@@ -86,7 +86,7 @@ Bilingual corporate website with project galleries and administration
 *Prototype*
 
 **CloudIVO**  
-Digital commerce, hosting management, customer support and employee attendance  
+Digital commerce, web hosting and domain management  
 *In development*
 
 **DAYM Mail AI**  
