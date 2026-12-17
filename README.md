@@ -28,7 +28,7 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 
 ---
 
-<table><tr><td width="100" align="center" valign="middle"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_logo_2015.svg" alt="Lenovo" width="80"></td><td valign="middle"><strong>Lenovo</strong><br>Technical System Engineer<br>13 January 2025 – 29 June 2026 · India</td></tr></table>
+<table><tr><td width="100" align="center" valign="middle"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_logo_2015.svg" alt="Lenovo" width="80"></td><td valign="middle"><strong>Lenovo</strong><br>Technical System Engineer<br>13 January 2025 – 29 June 2026<br>Head Office: Bengaluru (Bangalore), Karnataka, India</td></tr></table>
 
 - Hardware and software diagnostics, operating systems, drivers and firmware.
 - Technical support, service requests and documentation.
