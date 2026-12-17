@@ -18,56 +18,55 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 
 ## 💼 Professional experience
 
-<table>
-<tr><td align="center" width="145"><a href="https://daym.sa/"><img src="assets/daym.png" width="84" alt="DAYM"></a></td><td><strong>Daym Omrania DOC</strong><br>IT &amp; Cybersecurity Engineer<br>Riyadh, Saudi Arabia · 28 July 2026 – Present<br><strong>Current position</strong></td></tr>
-<tr><td colspan="2">
+<img src="assets/daym.png" alt="Daym Omrania DOC" width="115" align="left">
+
+**Daym Omrania DOC**  
+IT & Cybersecurity Engineer  
+28 July 2026 – Present · Riyadh, Saudi Arabia
+
+<br clear="all">
 
 - Windows Server, Active Directory, enterprise storage and network services.
 - LAN, managed switches, VoIP, endpoint support and business applications.
 - Corporate websites, internal tools, backup, data migration and infrastructure security.
 
-</td></tr>
-<tr><td align="center"><a href="https://www.lenovo.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_logo_2015.svg" width="115" alt="Lenovo"></a></td><td><strong>Lenovo</strong><br>Technical System Engineer<br>India · 13 January 2025 – 29 June 2026</td></tr>
-<tr><td colspan="2">
+---
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_logo_2015.svg" width="115" alt="Lenovo" align="left">
+
+**Lenovo**  
+Technical System Engineer  
+13 January 2025 – 29 June 2026 · India
+
+<br clear="all">
 
 - Hardware and software diagnostics, operating systems, drivers and firmware.
 - Technical support, service requests and documentation.
-
-</td></tr>
-</table>
 
 ## 🛠️ Technical skills
 
 ### Enterprise systems & hardware
 
-<table>
-<tr><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows8/windows8-original.svg" width="42" height="42" alt=""><br><strong>Windows Server</strong></td><td align="center" width="150"><strong>Active Directory</strong></td><td align="center" width="150"><img src="https://cdn.simpleicons.org/dell" width="42" height="42" alt=""><br><strong>Dell PowerEdge</strong></td><td align="center" width="150"><strong>Lenovo</strong></td></tr>
-<tr><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="42" height="42" alt=""><br><strong>Linux</strong></td></tr>
-</table>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows8/windows8-original.svg" width="30" height="30" alt="Windows Server"> <strong>Windows Server</strong> &nbsp;&nbsp; <img src="https://img.shields.io/badge/Active%20Directory-334155?style=flat-square" alt="Active Directory"> <img src="https://cdn.simpleicons.org/dell" width="30" height="30" alt="Dell PowerEdge"> <strong>Dell PowerEdge</strong> &nbsp;&nbsp; <img src="https://img.shields.io/badge/Lenovo-334155?style=flat-square" alt="Lenovo"> 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="30" height="30" alt="Linux"> <strong>Linux</strong> &nbsp;&nbsp;
 
 ### Storage, backup & data migration
 
-<table>
-<tr><td align="center" width="150"><img src="https://cdn.simpleicons.org/qnap" width="42" height="42" alt=""><br><strong>QNAP NAS</strong></td><td align="center" width="150"><img src="https://cdn.simpleicons.org/dropbox" width="42" height="42" alt=""><br><strong>Dropbox</strong></td><td align="center" width="150"><strong>Qsync Central</strong></td><td align="center" width="150"><strong>Hybrid Backup Sync 3</strong></td></tr>
-<tr><td align="center" width="150"><strong>FreeFileSync</strong></td><td align="center" width="150"><strong>Data Migration</strong></td><td align="center" width="150"><strong>SMB</strong></td><td align="center" width="150"><strong>Backup &amp; Recovery</strong></td></tr>
-</table>
+<img src="https://cdn.simpleicons.org/qnap" width="30" height="30" alt="QNAP NAS"> <strong>QNAP NAS</strong> &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/dropbox" width="30" height="30" alt="Dropbox"> <strong>Dropbox</strong> &nbsp;&nbsp; <img src="https://img.shields.io/badge/Qsync%20Central-334155?style=flat-square" alt="Qsync Central"> <img src="https://img.shields.io/badge/Hybrid%20Backup%20Sync%203-334155?style=flat-square" alt="Hybrid Backup Sync 3"> 
+<img src="https://img.shields.io/badge/FreeFileSync-334155?style=flat-square" alt="FreeFileSync"> <img src="https://img.shields.io/badge/Data%20Migration-334155?style=flat-square" alt="Data Migration"> <img src="https://img.shields.io/badge/SMB-334155?style=flat-square" alt="SMB"> <img src="https://img.shields.io/badge/Backup%20%26%20Recovery-334155?style=flat-square" alt="Backup &amp; Recovery">
 
 ### Networking, security & communications
 
-<table>
-<tr><td align="center" width="150"><strong>Aruba Instant On</strong></td><td align="center" width="150"><strong>HPE Aruba</strong></td><td align="center" width="150"><strong>Grandstream UCM</strong></td><td align="center" width="150"><strong>Hikvision</strong></td></tr>
-<tr><td align="center" width="150"><strong>DNS &amp; DHCP</strong></td><td align="center" width="150"><strong>TCP/IP</strong></td><td align="center" width="150"><strong>Cybersecurity</strong></td><td align="center" width="150"><strong>Outlook</strong></td></tr>
-<tr><td align="center" width="150"><strong>MailHostBox</strong></td></tr>
-</table>
+<img src="https://img.shields.io/badge/Aruba%20Instant%20On-334155?style=flat-square" alt="Aruba Instant On"> <img src="https://img.shields.io/badge/HPE%20Aruba-334155?style=flat-square" alt="HPE Aruba"> <img src="https://img.shields.io/badge/Grandstream%20UCM-334155?style=flat-square" alt="Grandstream UCM"> <img src="https://img.shields.io/badge/Hikvision-334155?style=flat-square" alt="Hikvision"> 
+<img src="https://img.shields.io/badge/DNS%20%26%20DHCP-334155?style=flat-square" alt="DNS &amp; DHCP"> <img src="https://img.shields.io/badge/TCP%2FIP-334155?style=flat-square" alt="TCP/IP"> <img src="https://img.shields.io/badge/Cybersecurity-334155?style=flat-square" alt="Cybersecurity"> <img src="https://img.shields.io/badge/Outlook-334155?style=flat-square" alt="Outlook"> 
+<img src="https://img.shields.io/badge/MailHostBox-334155?style=flat-square" alt="MailHostBox">
 
 ### Software & web development
 
-<table>
-<tr><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="42" height="42" alt=""><br><strong>Python</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="42" height="42" alt=""><br><strong>JavaScript</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="42" height="42" alt=""><br><strong>PHP</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="42" height="42" alt=""><br><strong>React</strong></td></tr>
-<tr><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="42" height="42" alt=""><br><strong>Next.js</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="42" height="42" alt=""><br><strong>Node.js</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="42" height="42" alt=""><br><strong>MySQL</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="42" height="42" alt=""><br><strong>SQLite</strong></td></tr>
-<tr><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg" width="42" height="42" alt=""><br><strong>Prisma</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-original.svg" width="42" height="42" alt=""><br><strong>WordPress</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt=""><br><strong>Git</strong></td><td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="42" height="42" alt=""><br><strong>GitHub</strong></td></tr>
-<tr><td align="center" width="150"><img src="https://cdn.simpleicons.org/hostinger" width="42" height="42" alt=""><br><strong>Hostinger</strong></td><td align="center" width="150"><img src="https://cdn.simpleicons.org/cpanel" width="42" height="42" alt=""><br><strong>cPanel</strong></td></tr>
-</table>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="30" height="30" alt="Python"> <strong>Python</strong> &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="30" height="30" alt="JavaScript"> <strong>JavaScript</strong> &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="30" height="30" alt="PHP"> <strong>PHP</strong> &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="30" height="30" alt="React"> <strong>React</strong> &nbsp;&nbsp; 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="30" height="30" alt="Next.js"> <strong>Next.js</strong> &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="30" height="30" alt="Node.js"> <strong>Node.js</strong> &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="30" height="30" alt="MySQL"> <strong>MySQL</strong> &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="30" height="30" alt="SQLite"> <strong>SQLite</strong> &nbsp;&nbsp; 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg" width="30" height="30" alt="Prisma"> <strong>Prisma</strong> &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-original.svg" width="30" height="30" alt="WordPress"> <strong>WordPress</strong> &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="30" height="30" alt="Git"> <strong>Git</strong> &nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="30" height="30" alt="GitHub"> <strong>GitHub</strong> &nbsp;&nbsp; 
+<img src="https://cdn.simpleicons.org/hostinger" width="30" height="30" alt="Hostinger"> <strong>Hostinger</strong> &nbsp;&nbsp; <img src="https://cdn.simpleicons.org/cpanel" width="30" height="30" alt="cPanel"> <strong>cPanel</strong> &nbsp;&nbsp;
 
 | Domain | Technologies |
 |---|---|
