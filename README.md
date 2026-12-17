@@ -23,6 +23,8 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 ## 💼 Professional experience
 
 ### Daym Omrania Contracting Company — Riyadh, Saudi Arabia
+
+[![DAYM Omrania](https://img.shields.io/badge/DAYM%20OMRANIA-Contracting%20Company-164E63?style=for-the-badge)](https://daym.sa/)
 **IT & Cybersecurity Engineer** | 28 July 2026 – Present
 
 ![Current role](https://img.shields.io/badge/Status-Currently%20Working-16803C?style=flat-square)
@@ -34,6 +36,8 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 - Support backup, disaster recovery, data migration and infrastructure security.
 
 ### Lenovo — India
+
+[![Lenovo](https://img.shields.io/badge/Lenovo-E2231A?style=for-the-badge&logo=lenovo&logoColor=white)](https://www.lenovo.com/)
 **Technical System Engineer** | 13 January 2025 – 29 June 2026
 
 ![Previous role](https://img.shields.io/badge/Status-Previous%20Experience-64748B?style=flat-square)
@@ -44,8 +48,39 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 
 ## 🛠️ Technical skills
 
+### Enterprise systems & hardware
+
 ![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=for-the-badge)
+![Dell PowerEdge](https://img.shields.io/badge/Dell%20PowerEdge-0076CE?style=for-the-badge&logo=dell&logoColor=white)
+![Lenovo](https://img.shields.io/badge/Lenovo-E2231A?style=for-the-badge&logo=lenovo&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white)
+
+### Storage, backup & data migration
+
+![QNAP NAS](https://img.shields.io/badge/QNAP%20NAS-0055A5?style=for-the-badge&logo=qnap&logoColor=white)
+![Qsync Central](https://img.shields.io/badge/Qsync%20Central-0055A5?style=for-the-badge)
+![Hybrid Backup Sync 3](https://img.shields.io/badge/Hybrid%20Backup%20Sync%203-0055A5?style=for-the-badge)
+![Dropbox](https://img.shields.io/badge/Dropbox-0061FF?style=for-the-badge&logo=dropbox&logoColor=white)
+![FreeFileSync](https://img.shields.io/badge/FreeFileSync-388E3C?style=for-the-badge)
+![Data Migration](https://img.shields.io/badge/Data%20Migration-0F766E?style=for-the-badge)
+![SMB File Sharing](https://img.shields.io/badge/SMB%20File%20Sharing-475569?style=for-the-badge)
+![Backup & Recovery](https://img.shields.io/badge/Backup%20%26%20Recovery-2563EB?style=for-the-badge)
+
+### Networking, security & communications
+
+![Aruba Instant On](https://img.shields.io/badge/Aruba%20Instant%20On-F58220?style=for-the-badge)
+![HPE Aruba](https://img.shields.io/badge/HPE%20Aruba-01A982?style=for-the-badge)
+![Grandstream UCM](https://img.shields.io/badge/Grandstream%20UCM-164E63?style=for-the-badge)
+![Hikvision](https://img.shields.io/badge/Hikvision-D71920?style=for-the-badge)
+![DNS & DHCP](https://img.shields.io/badge/DNS%20%26%20DHCP-334155?style=for-the-badge)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-334155?style=for-the-badge)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-7C3AED?style=for-the-badge)
+![Microsoft Outlook](https://img.shields.io/badge/Microsoft%20Outlook-0078D4?style=for-the-badge)
+![MailHostBox](https://img.shields.io/badge/MailHostBox-475569?style=for-the-badge)
+
+### Software & web development
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-A87900?style=for-the-badge&logo=javascript&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
@@ -53,9 +88,13 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
+![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
 
 | Domain | Technologies |
 |---|---|
@@ -64,7 +103,10 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 | Security | Kali Linux, network security, access control, endpoint security |
 | Development | HTML, CSS, JavaScript, PHP, Python, Node.js, React, Next.js |
 | Databases | MySQL, SQLite, Prisma |
-| Infrastructure | QNAP NAS, backup and recovery, virtualization, Hyper-V, VMware |
+| Infrastructure | QNAP NAS, Dell PowerEdge, backup and recovery, virtualization, Hyper-V, VMware |
+| Data migration | QNAP HBS 3, Qsync Central, Dropbox-to-NAS migration, FreeFileSync, server-to-server transfers, SMB shares |
+| Communications | Grandstream UCM6301, IP telephony, Microsoft Outlook, IMAP/SMTP, SPF, DKIM, MX records |
+| Physical IT | Hikvision attendance and access-control devices, network printers, workstation diagnostics |
 | Web & cloud | WordPress, cPanel, Hostinger, Git, GitHub, cloud fundamentals |
 
 ## 🚀 Featured software projects
@@ -85,7 +127,11 @@ I work across enterprise IT infrastructure, cybersecurity, networking, systems a
 
 - Enterprise Windows Server and Active Directory deployment
 - Network administration and connectivity troubleshooting
-- NAS storage, backup and data migration
+- QNAP NAS administration, storage volumes, Qsync Central and Hybrid Backup Sync 3
+- Dropbox-to-NAS migration, server-to-server data migration planning, file synchronization and backup verification
+- SMB file sharing, NTFS permissions and shared accounting application connectivity
+- Aruba managed switch administration and LAN troubleshooting
+- Grandstream UCM6301 IP telephony and Hikvision attendance/access-control support
 - Business email and DNS troubleshooting
 - VoIP deployment and administration
 - IT support and business application recovery
